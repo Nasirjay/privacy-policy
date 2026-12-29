@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Account &amp; Data Deletion — Mythic Stylist: Goddess Dress</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #070a14;
+      --card: #121829;
+      --border: rgba(255, 255, 255, 0.12);
+      --text: #f1f5f9;
+      --muted: #cbd5e1;
+      --accent: #f59e0b;
+      --cyan: #22d3ee;
+      --danger: #fb7185;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.12), transparent 45%), var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.65rem;
+      color: #fff;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--accent);
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.12rem;
+      color: var(--cyan);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    h2.danger { color: var(--danger); }
+    p, li { color: var(--muted); font-size: 0.95rem; }
+    ol, ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: 12px;
+    }
+    a { color: var(--accent); }
+    .note {
+      margin-top: 28px;
+      font-size: 0.85rem;
+      color: #94a3b8;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+    strong { color: #fff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Account &amp; Data Deletion</h1>
+    <p class="subtitle">Mythic Stylist: Goddess Dress &middot; Package: com.mythicstylist.goddessdress</p>
+    <p>
+      Players can delete <strong>specific saved data without deleting their account</strong>, or permanently
+      delete their <strong>entire cloud account and all associated game data</strong> at any time.
+    </p>
+
+    <h2>Option 1: Delete Some or All Game Data Without Deleting Your Account</h2>
+    <p>You can remove saved progress or backups while keeping your Google Sign-In link active:</p>
+    <ol>
+      <li>Open <strong>Mythic Stylist: Goddess Dress</strong> on your device.</li>
+      <li>Tap <strong>Cloud</strong> in the top bar to open <em>Cloud Save &amp; Account Sync</em>.</li>
+      <li>Under <strong>Cloud Backup Snapshots</strong>, tap the <strong>trash icon</strong> next to any backup entry to delete it individually.</li>
+      <li>To reset your active local progress (coins, stars, wins, and unlocked non-starter items), return to the Runway screen, tap <strong>Reset Progress</strong>, and confirm.</li>
+      <li>To clear all local app data on Android, go to <strong>Settings &rarr; Apps &rarr; Mythic Stylist &rarr; Storage &rarr; Clear Storage</strong>.</li>
+    </ol>
+
+    <h2 class="danger">Option 2: Permanently Delete Your Account &amp; All Cloud Data (In-App)</h2>
+    <ol>
+      <li>Open <strong>Mythic Stylist: Goddess Dress</strong> and make sure you are signed in with Google.</li>
+      <li>Tap <strong>Cloud</strong> in the top bar.</li>
+      <li>Scroll to and tap <strong>Delete Cloud Account &amp; Data</strong>.</li>
+      <li>Confirm the warning prompt and re-authenticate with Google if requested.</li>
+    </ol>
+    <div class="box">
+      <strong>Deleted immediately:</strong> Your Firebase Authentication user link, primary cloud save
+      document (<code>saves/{userId}</code>), and all cloud backup snapshots under
+      <code>saves/{userId}/backups</code>.
+    </div>
+
+    <h2>Option 3: Request Deletion by Email (If You Uninstalled the App)</h2>
+    <p>
+      If you no longer have the app installed, email us from the Google account address used to sign in:
+    </p>
+    <div class="box">
+      <strong>Email:</strong> <a href="mailto:nasirjay@gmail.com?subject=Data%20or%20Account%20Deletion%20Request%20-%20Mythic%20Stylist">nasirjay@gmail.com</a><br />
+      <strong>Subject:</strong> <code>Data or Account Deletion Request - Mythic Stylist</code><br />
+      <strong>Please specify:</strong> Whether you want <em>partial data deletion</em> (backups/progress only) or
+      <em>full account &amp; cloud data deletion</em>.
+    </div>
+    <p>We process verified deletion requests within <strong>7 business days</strong> and send a confirmation reply once completed.</p>
+
+    <h2>Data Deleted vs. Retained</h2>
+    <ul>
+      <li><strong>Deleted:</strong> Account sign-in link (Firebase Auth), game progress (coins, stars, wins, unlocked heroines, outfits, stages), and cloud backup snapshots.</li>
+      <li><strong>Not stored by us:</strong> We do not maintain personal marketing profiles or payment card records.</li>
+      <li><strong>Third-party advertising:</strong> If you interacted with ads served by Google AdMob, ad identifier usage and retention are governed by Google&rsquo;s privacy policies; you can reset or delete your Advertising ID anytime in <strong>Android Settings &rarr; Privacy &rarr; Ads</strong>.</li>
+      <li><strong>Retention period:</strong> In-app deletion removes cloud records immediately; verified email deletion requests are completed within 7 business days.</li>
+    </ul>
+
+    <p class="note">Last updated: December 29, 2026 &middot; Developer contact: nasirjay@gmail.com</p>
+  </main>
+</body>
+</html>
